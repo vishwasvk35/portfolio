@@ -17,7 +17,7 @@ export function DockDemo() {
         <DockIcon className="bg-black/10 dark:bg-white/10" link="https://leetcode.com/u/neuralbro">
           <Icons.googleDrive className="size-full" />
         </DockIcon>
-        <DockIcon className="bg-black/10 dark:bg-white/10" link="https://www.linkedin.com/in/vishwas-kulkarni-13b74227">
+        <DockIcon className="bg-black/10 dark:bg-white/10" link="https://www.linkedin.com/in/vishwas-kulkarni-13b74227a">
           <Icons.notion className="size-full" />
         </DockIcon>
         <DockIcon className="bg-black/10 dark:bg-white/10" link="https://mail.google.com/mail/?view=cm&fs=1&to=vishwasvk35@gmail.com">
